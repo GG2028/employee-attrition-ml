@@ -10,7 +10,7 @@ An educational proof of concept for an **HR employee attrition risk screening wo
 - **Business goal:** support HR review prioritisation, not automated employment decisions.
 - **Data:** 1,470 synthetic employee records; 237 positive attrition cases (~16.1%).
 - **Methods:** stratified train/test split; preprocessing pipeline; Random Forest and Gradient Boosting comparisons; stratified five-fold cross-validation.
-- **Final model:** Gradient Boosting Refinement 1, classification threshold **0.24**.
+- **Final model:** Gradient Boosting, classification threshold **0.24**.
 - **Automation demonstration:** batched predictions and a simulated HR Priority Review Report.
 
 ## Primary evaluation — original held-out test set
