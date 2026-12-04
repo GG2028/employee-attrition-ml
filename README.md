@@ -55,6 +55,4 @@ Download the original dataset from its [public source](https://www.kaggle.com/da
 
 The data are synthetic, not records from a real employer. Model performance on any actual organisation's workforce remains unverified. This is a learning prototype, **not an operational HR decision system**. Any deployment requires legal/privacy review, subgroup fairness assessment, access controls, audit logging, monitoring and human oversight.
 
-## Privacy and publication
 
-No student name, student number, local username, personal machine path, actual employee data, exported individual-risk CSV or fitted model binary is included in the public release. Check your course's publication rules before making the repository public.
