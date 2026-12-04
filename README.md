@@ -2,7 +2,8 @@
 
 An educational proof of concept for an **HR employee attrition risk screening workflow**, developed using the public synthetic IBM HR Analytics dataset.
 
-**[View the project website](https://GG2028.github.io/employee-attrition-ml/)** *(replace `GG2028` if your GitHub username differs)*
+**[View the Full Project Report](https://gg2028.github.io/employee-attrition-ml/Employee_Attrition_Public.html)**
+
 
 ## Project overview
 
